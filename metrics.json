@@ -1,0 +1,72 @@
+[
+  {
+    "timestamp": "2025-07-31T00:18:45.818505",
+    "profile": "aggressive",
+    "steps": 2122,
+    "distance": 2122,
+    "score": 90
+  },
+  {
+    "timestamp": "2025-07-31T00:21:04.489763",
+    "profile": "aggressive",
+    "steps": 2079,
+    "distance": 2079,
+    "score": 88
+  },
+  {
+    "timestamp": "2025-07-31T00:25:54.441480",
+    "profile": "aggressive",
+    "steps": 1089,
+    "distance": 1089,
+    "score": 51
+  },
+  {
+    "timestamp": "2025-07-31T00:35:36.284577",
+    "profile": "aggressive",
+    "steps": 980,
+    "distance": 980,
+    "score": 52
+  },
+  {
+    "timestamp": "2025-07-31T00:36:27.850589",
+    "profile": "aggressive",
+    "steps": 981,
+    "distance": 981,
+    "score": 52
+  },
+  {
+    "timestamp": "2025-07-31T00:36:35.956990",
+    "profile": "aggressive",
+    "steps": 982,
+    "distance": 982,
+    "score": 52
+  },
+  {
+    "timestamp": "2025-07-31T00:45:51.314883",
+    "profile": "aggressive",
+    "steps": 1741,
+    "distance": 1741,
+    "score": 60
+  },
+  {
+    "timestamp": "2025-07-31T00:45:56.176507",
+    "profile": "aggressive",
+    "steps": 1742,
+    "distance": 1742,
+    "score": 60
+  },
+  {
+    "timestamp": "2025-07-31T20:25:47.759347",
+    "profile": "aggressive",
+    "steps": 3477,
+    "distance": 3477,
+    "score": 113
+  },
+  {
+    "timestamp": "2025-07-31T20:26:10.350668",
+    "profile": "aggressive",
+    "steps": 3478,
+    "distance": 3478,
+    "score": 113
+  }
+]
